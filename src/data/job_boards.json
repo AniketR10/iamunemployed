@@ -955,6 +955,11 @@
       "description": "A straightforward global job board dedicated to connecting job seekers with high-paying, remote-first positions worldwide, catering to tech enthusiasts and professionals seeking flexible work."
     },
     {
+      "name": "RemoteWorkUSA",
+      "url": "https://www.remoteworkusa.com/",
+      "description": "A job board of fully remote roles open to US-based candidates, updated daily."
+    },
+    {
       "name": "RemoteFR",
       "url": "https://remoteFR.com"
     },
