@@ -1734,6 +1734,11 @@
     {
       "name": "coolstartupjobs",
       "url": "https://www.coolstartupjobs.com"
+    },
+    {
+      "name": "Otto Sensei",
+      "url": "https://www.ottosensei.com/startup-jobs",
+      "description": "Open jobs at startups, read every day from the companies' own career pages. Filter by role, city and remote."
     }
   ],
   "Open Source": [
