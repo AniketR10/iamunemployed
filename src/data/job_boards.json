@@ -2326,6 +2326,11 @@
     {
       "name": "Next Level Jobs EU",
       "url": "https://nextleveljobs.eu/?utm_source=github&utm_medium=referral&utm_campaign=tramcar-awesome-job-boards"
+    },
+    {
+      "name": "Remoet",
+      "url": "https://www.remoet.dev/",
+      "description": "Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters."
     }
   ],
   "Writing": [
